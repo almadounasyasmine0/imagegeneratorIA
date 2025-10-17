@@ -1,0 +1,7 @@
+gradio>=3.0
+diffusers
+transformers
+accelerate
+safetensors
+torch
+Pillow
